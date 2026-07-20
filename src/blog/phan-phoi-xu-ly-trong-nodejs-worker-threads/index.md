@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: 'Phân phối xử lý trong Nodejs P2: Worker threads'
 date: 2022-05-28
 category: Nodejs
@@ -10,7 +10,7 @@ tags:
 - optimization
 ---
 Module worker_threads được thêm vào Nodejs kể từ v10.5, Worker thread có thể được sử dụng để giải quyết các vấn đề của child processes vì thread nhẹ và các worker thread chia sẻ bộ nhớ hay cũng có thể giao tiếp với nhau. <br/>
-Chúng ta cứ hiểu là sự khác biệt giữa __worker thread__ và __child processes__ cũng giống như sự khác biệt giữa __thread__ và __processes__ trong hệ thống máy tính vậy.
+Chúng ta cứ hiểu là sự khác biệt giữa __worker thread__ và __child processes__ cũng giống như sự khác biệt giữa __thread__ và __process__ trong hệ thống máy tính vậy.
 ![Worker threads trong Nodejs](image.jpeg)
 Quay trở lại bài toán từ phần 1, chúng ta sẽ triển khai worker threads để giải quyết nó.
 
@@ -115,7 +115,7 @@ function runSumEvenNumberWorker(data) {
 }
 
 function divisionOfWork(number) {
-  // Giả sử ta sẽ có tôí đa 4 worker
+  // Giả sử ta sẽ có tối đa 4 worker
   // Giờ ta chia number thành các phần bằng nhau để giao cho worker xử lý
   const oneOfPiece = parseInt(number / 4)
   let start = 0

@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: 'Phân phối xử lý trong Nodejs P1: Child processes'
 date: 2022-05-28
 category: Nodejs
@@ -87,7 +87,7 @@ app.get("/greeting", (req, res) => {
 })
 
 app.get("/get-fibonacci", (req, res) => {
-    const childProcess = fork("./child.js") // tham số đầu vào chính là path của file chứa code tính fibonaci 
+    const childProcess = fork("./child.js") // tham số đầu vào chính là path của file chứa code tính fibonacci 
     childProcess.send({ number: parseInt(req.query.number) }) // gửi data qua cho child process thông qua IPC
     
     const startTime = new Date()
