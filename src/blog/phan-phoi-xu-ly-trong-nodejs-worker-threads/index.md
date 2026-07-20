@@ -1,7 +1,7 @@
 ---
 draft: false
 title: 'Phân phối xử lý trong Nodejs P2: Worker threads'
-date: 2022-05-28
+date: 2022-05-29
 category: Nodejs
 image: image.jpeg
 tags:
