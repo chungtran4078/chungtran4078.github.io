@@ -1,5 +1,1 @@
-{
-    "componentChunkName": "component---src-templates-tag-tsx",
-    "path": "/tags/blog/",
-    "result": {"data":{"site":{"siteMetadata":{"title":"Chung Tran"}},"allMarkdownRemark":{"edges":[{"node":{"excerpt":"Hồi mới code, mình cũng từng xài WordPress. Mất 2 tiếng cài đặt, 1 tiếng chọn theme, 3 tiếng custom CSS cho cái theme nó vừa ý, và cuối cùng…","fields":{"slug":"/gatsby-github-pages-blog-mien-phi/"},"frontmatter":{"date":"2026-07-20","title":"Gatsby + GitHub Pages = Blog miễn phí trọn đời, nghe như lừa đảo nhưng thật 100%","category":"Frontend","tags":["gatsby","react","github","blog"]}}}]}},"pageContext":{"tag":"blog"}},
-    "staticQueryHashes": ["3649515864","3894061898"]}
+{"componentChunkName":"component---src-templates-tag-tsx","path":"/tags/blog/","result":{"data":{"site":{"siteMetadata":{"title":"Chung Tran"}},"allMarkdownRemark":{"edges":[{"node":{"excerpt":"Hồi mới code, mình cũng từng xài WordPress. Mất 2 tiếng cài đặt, 1 tiếng chọn theme, 3 tiếng custom CSS cho cái theme nó vừa ý, và cuối cùng…","fields":{"slug":"/gatsby-github-pages-blog-mien-phi/"},"frontmatter":{"date":"2026-07-20","title":"Gatsby + GitHub Pages = Blog miễn phí trọn đời, nghe như lừa đảo nhưng thật 100%","category":"Frontend","tags":["gatsby","react","github","blog"]}}}]}},"pageContext":{"tag":"blog"}},"staticQueryHashes":["3649515864","3894061898"],"slicesMap":{}}
