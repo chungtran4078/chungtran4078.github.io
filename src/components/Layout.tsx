@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react'
-import { StaticQuery, graphql } from 'gatsby'
+import { Link, StaticQuery, graphql } from 'gatsby'
 import Header from './Header'
 
 type StaticQueryData = {
@@ -39,7 +39,7 @@ export default function Layout ({ children } : LayoutProps) {
           >
             {children}
             <footer>
-              © me 2018, Built with <a target="_blank" rel="noopener noreferrer" href="https://www.gatsbyjs.org">Gatsby</a>
+              © me 2018, Built with <a target="_blank" rel="noopener noreferrer" href="https://www.gatsbyjs.org">Gatsby</a> · <Link to="/donate/">Mời mình ly cà phê</Link>
             </footer>
           </div>
         </div>

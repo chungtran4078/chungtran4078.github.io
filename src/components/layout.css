@@ -668,3 +668,124 @@ code[class*="language-"], pre[class*="language-"] {
   padding-left: 2.8em;
   overflow: initial;
 }
+
+/* Donate page */
+.donate-intro {
+  max-width: 34em;
+  margin-bottom: 2.5rem;
+}
+.donate-intro h1 {
+  line-height: 1.2;
+}
+.donate-intro p {
+  margin-bottom: .5rem;
+}
+.donate-intro .donate-intro-en {
+  color: hsla(0, 0%, 0%, 0.65);
+}
+.donate-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem 2rem;
+  margin-bottom: 3rem;
+}
+.donate-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.donate-option h2 {
+  font-size: 1.4em;
+}
+.donate-option p {
+  margin-bottom: 1rem;
+}
+.donate-cup {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  margin-bottom: 1rem;
+  transform-origin: 50% 96%;
+}
+.donate-cup-art {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.donate-line {
+  stroke: #0d0c22;
+  stroke-width: 6;
+  stroke-linejoin: round;
+}
+.donate-straw {
+  stroke: #c2297f;
+  stroke-width: 16;
+  stroke-linecap: round;
+}
+.donate-qr {
+  position: absolute;
+  left: 18%;
+  width: 64%;
+  height: auto;
+  margin: 0;
+  background: #fff;
+  border-radius: 14px;
+}
+.donate-qr-momo {
+  top: 31%;
+  border: 3px solid #f5a9d6;
+}
+.donate-qr-bmc {
+  top: 34%;
+  padding: 10px;
+}
+.donate-button {
+  display: inline-block;
+  padding: .6em 1.6em;
+  margin-bottom: 1rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.donate-button:hover {
+  text-decoration: underline;
+}
+.donate-button:focus-visible {
+  outline: 3px solid #663399;
+  outline-offset: 3px;
+}
+.donate-button-momo {
+  background: #b0206f;
+  color: #fff;
+}
+.donate-button-bmc {
+  background: #ffdd00;
+  color: #0d0c22;
+}
+.donate-option .donate-hint {
+  max-width: 22em;
+  margin-bottom: 0;
+  font-size: .85em;
+  color: hsla(0, 0%, 0%, 0.65);
+}
+@media (max-width: 700px) {
+  .donate-options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .donate-cup:hover {
+    animation: donate-nudge .6s ease-out;
+  }
+}
+@keyframes donate-nudge {
+  25% {
+    transform: rotate(-3deg);
+  }
+  55% {
+    transform: rotate(2deg);
+  }
+  80% {
+    transform: rotate(-1deg);
+  }
+}
