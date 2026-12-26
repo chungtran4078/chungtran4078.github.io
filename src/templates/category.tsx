@@ -76,7 +76,7 @@ export const pageQuery = graphql`
     }
     allMarkdownRemark(
         sort: { frontmatter: { date: DESC } }
-        filter: { frontmatter: { category: { eq: $category } } }
+        filter: { fields: { draft: { eq: false } }, frontmatter: { category: { eq: $category } } }
         ) {
       edges {
         node {
