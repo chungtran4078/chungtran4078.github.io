@@ -2,7 +2,7 @@
 
 ## Project overview
 
-Gatsby v5 blog deployed to GitHub Pages at `chungtran4078.github.io/blog/`. Vietnamese-language content with Vietnamese slugs.
+Gatsby v5 blog deployed to GitHub Pages at `chungtran4078.github.io/`. Vietnamese-language content with Vietnamese slugs.
 
 ## Commands
 
@@ -17,7 +17,7 @@ No test, lint, or typecheck scripts defined.
 
 ## Architecture
 
-- **Path prefix**: `/blog` — all internal links and assets are prefixed. When running locally, the site is at `/blog/`, not `/`.
+- **Path prefix**: none in practice — the site is served from `/`, both locally and in production. `gatsby-config.js` sets `pathPrefix: '/blog'`, but it only applies with `gatsby build --prefix-paths`, which `yarn build` does not use.
 - **Content**: Blog posts live in `src/blog/<slug>/index.md`. Each post is a Markdown file with YAML frontmatter.
 - **Blog post frontmatter**:
   ```
