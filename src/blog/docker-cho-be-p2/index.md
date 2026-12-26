@@ -16,7 +16,7 @@ Trong bài viết này chúng ta sẽ viết 1 Dockerfile đơn giản để bui
 
 ## Viết Dockerfile
 Trong thư mục chứa project mình có các file/folder như sau:
-![Dockerfile](folder-file.PNG)
+![Dockerfile](folder-file.png)
 - webroot (thư mục chứa source code)
 - Dockerfile
 - start.sh
@@ -87,7 +87,7 @@ docker build -t lamp-image .
 
 Lúc này Docker sẽ thực hiện pull những image cần thiết và build image, quá trình này phụ thuộc vào tốc độ mạng. Sau khi build xong thử run `docker images` ta sẽ được như sau.
 
-![Docker images](docker-image.PNG)
+![Docker images](docker-image.png)
 
 ## Chạy container
 Giờ đã có 1 image chứa LAMP rồi, mình có thể run bao nhiêu web server tùy ý, ở đây 1 webserver là 1 container.
@@ -98,7 +98,7 @@ Câu lệnh này sẽ thực hiện chạy một container có tên là __lamp-c
 
 Sau khi chạy, kiểm tra với lệnh `docker ps` ta có kết quả:
 
-![Docker containers](docker-ps.PNG)
+![Docker containers](docker-ps.png)
 
 Vậy là ta đã có 1 container đang chạy, tiếp tục trong thư mục __webroot__ thử tạo file __index.php__ với nội dung:
 ```php

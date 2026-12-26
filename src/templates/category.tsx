@@ -35,9 +35,6 @@ class CategoryTemplate extends React.Component<CategoryTemplateProps> {
 
     return (
       <Layout>
-        <Seo
-          title={`Posts in category "${category}"`}
-        />
         <h2>Category: {category}</h2>
         {posts.map(({ node }) => {
           const title = node.frontmatter.title || node.fields.slug
@@ -66,6 +63,10 @@ class CategoryTemplate extends React.Component<CategoryTemplateProps> {
 
 export default CategoryTemplate
 
+export const Head = ({ pageContext }: Pick<CategoryTemplateProps, 'pageContext'>) => (
+  <Seo title={`Posts in category "${pageContext.category}"`} />
+)
+
 export const pageQuery = graphql`
   query CategoryPage($category: String) {
     site {
@@ -74,7 +75,7 @@ export const pageQuery = graphql`
       }
     }
     allMarkdownRemark(
-        sort: { fields: [frontmatter___date], order: DESC }
+        sort: { frontmatter: { date: DESC } }
         filter: { frontmatter: { category: { eq: $category } } }
         ) {
       edges {

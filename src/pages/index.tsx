@@ -28,7 +28,7 @@ class BlogIndex extends React.Component {
         query {
           allMarkdownRemark(
             filter: { fields: { draft: { eq: false } } }
-            sort: { fields: [frontmatter___date], order: DESC }
+            sort: { frontmatter: { date: DESC } }
             ) {
             edges {
               node {
@@ -49,7 +49,6 @@ class BlogIndex extends React.Component {
           const posts = data.allMarkdownRemark.edges
           return (
             <Layout>
-              <Seo title="All posts" />
               {posts.map(({ node }) => {
                 const title = node.frontmatter.title || node.fields.slug
                 return (
@@ -71,3 +70,5 @@ class BlogIndex extends React.Component {
 }
 
 export default BlogIndex
+
+export const Head = () => <Seo title="All posts" />

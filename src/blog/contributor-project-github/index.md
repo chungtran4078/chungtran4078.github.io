@@ -9,7 +9,7 @@ Việc đóng góp code cho một dự án trên Github còn gọi được gọ
 
 __1. Fork dự án cần đóng góp code__
 
-![Fork](fork.PNG)
+![Fork](fork.png)
 
 Sau khi fork, trong danh sách repositories của mình sẽ xuất hiện repo vừa fork.
 
@@ -36,10 +36,10 @@ __3. Commit và tạo pull request__
 Sau khi thực hiện sửa code, tiến hành commit như bình thường.
 Tiếp tục, truy cập vào repositorie đã fork về trên github. Do lúc này source code trên repo của mình và repo của dự án gốc đã khác nhau nên sẽ xuất hiện nút __compare and pull request__.
 
-![Pull request](pull-request.PNG)
+![Pull request](pull-request.png)
 
 Click __compare and pull request__.
-![Pull request 2](pull-request2.PNG)
+![Pull request 2](pull-request2.png)
 
 __4. Done__
 

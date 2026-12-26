@@ -43,11 +43,6 @@ const PaperCup = () => (
 
 const DonatePage = () => (
   <Layout>
-    <Seo
-      title="Khều bạn một ly cà phê"
-      description="Mời Chung Tran một ly cà phê qua MoMo, VietQR hoặc Buy Me a Coffee."
-      lang="vi"
-    />
     <div className="donate-intro">
       <h1>Khều bạn một ly cà phê</h1>
       <p>
@@ -125,3 +120,11 @@ const DonatePage = () => (
 )
 
 export default DonatePage
+
+export const Head = () => (
+  <Seo
+    title="Khều bạn một ly cà phê"
+    description="Mời Chung Tran một ly cà phê qua MoMo, VietQR hoặc Buy Me a Coffee."
+    lang="vi"
+  />
+)

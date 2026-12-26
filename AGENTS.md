@@ -2,7 +2,7 @@
 
 ## Project overview
 
-Gatsby v3 blog deployed to GitHub Pages at `chungtran4078.github.io/blog/`. Vietnamese-language content with Vietnamese slugs.
+Gatsby v5 blog deployed to GitHub Pages at `chungtran4078.github.io/blog/`. Vietnamese-language content with Vietnamese slugs.
 
 ## Commands
 
@@ -36,12 +36,12 @@ No test, lint, or typecheck scripts defined.
 
 - **Source branch**: `develop` — all work happens here.
 - **Deploy branch**: `master` — contains the built `public/` directory (GitHub Pages).
-- Travis CI auto-deploys on push to `develop` using `GITHUB_TOKEN` env var.
+- GitHub Actions (`.github/workflows/deploy.yml`, Node 26) auto-deploys on push to `develop`.
 - Manual deploy: `yarn build` then push `public/` to `master` if CI fails.
 
 ## Conventions
 
 - No semicolons, single quotes, trailing commas (`es5`) — enforced by Prettier.
 - Blog post content is in Vietnamese. Slugs are Vietnamese kebab-case.
-- React 17 — no JSX transform needed (`"jsx": "preserve"` in tsconfig).
-- `@hot-loader/react-dom` is aliased during development only (see `gatsby-node.js`).
+- React 19 — no JSX transform needed (`"jsx": "preserve"` in tsconfig).
+- Page metadata goes in each page's `export const Head`, using the `Seo` component.

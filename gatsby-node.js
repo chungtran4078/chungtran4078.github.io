@@ -22,7 +22,7 @@ exports.createPages = ({ graphql, actions }) => {
           {
             allMarkdownRemark(
               filter: { fields: { draft: { eq: false } } }
-              sort: { fields: [frontmatter___date], order: DESC }
+              sort: { frontmatter: { date: DESC } }
               limit: 1000
             ) {
               edges {
@@ -111,18 +111,5 @@ exports.onCreateNode = ({ node, actions, getNode }) => {
       node,
       value,
     })
-  }
-}
-
-exports.onCreateWebpackConfig = ({
-  getConfig,
-  stage
-}) => {
-  const config = getConfig() 
-  if (stage.startsWith('develop') && config.resolve) {
-    config.resolve.alias = {
-      ...config.resolve.alias,
-      'react-dom': '@hot-loader/react-dom'
-    }
   }
 }

@@ -58,7 +58,6 @@ class BlogPostTemplate extends React.Component<BlogPostProps> {
 
     return (
       <Layout>
-        <Seo title={post.frontmatter.title} description={post.excerpt} image={getSrc(post.frontmatter.image)}/>
         <div className="post-meta">
           <h1 className="post-title">{post.frontmatter.title}</h1>
           <small>Date: {post.frontmatter.date} | Category: <Link
@@ -99,6 +98,11 @@ class BlogPostTemplate extends React.Component<BlogPostProps> {
 }
 
 export default BlogPostTemplate
+
+export const Head = ({ data }: Pick<BlogPostProps, 'data'>) => {
+  const { frontmatter, excerpt } = data.markdownRemark
+  return <Seo title={frontmatter.title} description={excerpt} image={getSrc(frontmatter.image)} />
+}
 
 export const pageQuery = graphql`
   query BlogPostBySlug($slug: String!) {

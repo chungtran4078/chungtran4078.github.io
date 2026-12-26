@@ -46,9 +46,6 @@ class TagTemplate extends React.Component<TagTemplateProps> {
 
     return (
       <Layout>
-        <Seo
-          title={`Posts in tag "${tag}"`}
-        />
         <h2>Tags: {tag}</h2>
         {posts.map(({ node }) => {
           const title = node.frontmatter.title || node.fields.slug
@@ -77,6 +74,10 @@ class TagTemplate extends React.Component<TagTemplateProps> {
 
 export default TagTemplate
 
+export const Head = ({ pageContext }: Pick<TagTemplateProps, 'pageContext'>) => (
+  <Seo title={`Posts in tag "${pageContext.tag}"`} />
+)
+
 export const pageQuery = graphql`
   query TagPage($tag: String) {
     site {
@@ -85,7 +86,7 @@ export const pageQuery = graphql`
       }
     }
     allMarkdownRemark(
-        sort: { fields: [frontmatter___date], order: DESC }
+        sort: { frontmatter: { date: DESC } }
         filter: { frontmatter: { tags: { in: [$tag] } } }
         ) {
       edges {
