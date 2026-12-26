@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Gatsby + GitHub Pages = Blog miễn phí trọn đời, nghe như lừa đảo nhưng thật 100%
+title: Gatsby + GitHub Pages = Blog miễn phí trọn đời
 date: 2026-07-20
 category: Frontend
 tags:
