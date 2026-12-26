@@ -1,0 +1,241 @@
+<!DOCTYPE html><html lang="en" data-original-tag="html"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/><meta http-equiv="x-ua-compatible" content="ie=edge"/><meta name="generator" content="Gatsby 5.16.2"/><meta name="theme-color" content="#663399"/><meta name="description" content="Muốn dạy AI nhớ mặt một nhân vật thì phải cho nó xem ảnh. Nhiều ảnh. Đủ góc, đủ biểu cảm, đủ cảnh. Mà ảnh ở đâu ra? Ở trong video chứ đâu. Mỗi giây có hai mấy…" data-gatsby-head="true"/><meta property="og:title" content="CastSnap: Chụp nhân vật trong video để train AI mà không gãy tay" data-gatsby-head="true"/><meta property="og:description" content="Muốn dạy AI nhớ mặt một nhân vật thì phải cho nó xem ảnh. Nhiều ảnh. Đủ góc, đủ biểu cảm, đủ cảnh. Mà ảnh ở đâu ra? Ở trong video chứ đâu. Mỗi giây có hai mấy…" data-gatsby-head="true"/><meta property="og:type" content="website" data-gatsby-head="true"/><meta property="og:image" content="/static/3462adff7b8478162426c7b9ffe6a53c/b3203/castsnap.png" data-gatsby-head="true"/><meta name="twitter:card" content="summary" data-gatsby-head="true"/><meta name="twitter:creator" content="@chungtran4078" data-gatsby-head="true"/><meta name="twitter:title" content="CastSnap: Chụp nhân vật trong video để train AI mà không gãy tay" data-gatsby-head="true"/><meta name="twitter:description" content="Muốn dạy AI nhớ mặt một nhân vật thì phải cho nó xem ảnh. Nhiều ảnh. Đủ góc, đủ biểu cảm, đủ cảnh. Mà ảnh ở đâu ra? Ở trong video chứ đâu. Mỗi giây có hai mấy…" data-gatsby-head="true"/><meta name="google-site-verification" content="OXO63UNlYgp3J5znjIDm1AWeHj7MCcoSLxJV3ucTSUo" data-gatsby-head="true"/><link rel="icon" href="/favicon-32x32.png?v=4a9773549091c227cd2eb82ccd9c5e3a" type="image/png"/><link rel="manifest" href="/manifest.webmanifest" crossorigin="anonymous"/><link rel="apple-touch-icon" sizes="48x48" href="/icons/icon-48x48.png?v=4a9773549091c227cd2eb82ccd9c5e3a"/><link rel="apple-touch-icon" sizes="72x72" href="/icons/icon-72x72.png?v=4a9773549091c227cd2eb82ccd9c5e3a"/><link rel="apple-touch-icon" sizes="96x96" href="/icons/icon-96x96.png?v=4a9773549091c227cd2eb82ccd9c5e3a"/><link rel="apple-touch-icon" sizes="144x144" href="/icons/icon-144x144.png?v=4a9773549091c227cd2eb82ccd9c5e3a"/><link rel="apple-touch-icon" sizes="192x192" href="/icons/icon-192x192.png?v=4a9773549091c227cd2eb82ccd9c5e3a"/><link rel="apple-touch-icon" sizes="256x256" href="/icons/icon-256x256.png?v=4a9773549091c227cd2eb82ccd9c5e3a"/><link rel="apple-touch-icon" sizes="384x384" href="/icons/icon-384x384.png?v=4a9773549091c227cd2eb82ccd9c5e3a"/><link rel="apple-touch-icon" sizes="512x512" href="/icons/icon-512x512.png?v=4a9773549091c227cd2eb82ccd9c5e3a"/><link rel="sitemap" type="application/xml" href="/sitemap/sitemap-index.xml"/><title data-gatsby-head="true">CastSnap: Chụp nhân vật trong video để train AI mà không gãy tay | Chung Tran</title><style data-href="/styles.e7e8e0dc75e25e477584.css" data-identity="gatsby-global-css">code[class*=language-],pre[class*=language-]{word-wrap:normal;background:none;color:#ccc;font-family:Consolas,Monaco,Andale Mono,Ubuntu Mono,monospace;font-size:1em;hyphens:none;line-height:1.5;tab-size:4;text-align:left;white-space:pre;word-break:normal;word-spacing:normal}pre[class*=language-]{margin:.5em 0;overflow:auto;padding:1em}:not(pre)>code[class*=language-],pre[class*=language-]{background:#2d2d2d}:not(pre)>code[class*=language-]{border-radius:.3em;padding:.1em;white-space:normal}.token.block-comment,.token.cdata,.token.comment,.token.doctype,.token.prolog{color:#999}.token.punctuation{color:#ccc}.token.attr-name,.token.deleted,.token.namespace,.token.tag{color:#e2777a}.token.function-name{color:#6196cc}.token.boolean,.token.function,.token.number{color:#f08d49}.token.class-name,.token.constant,.token.property,.token.symbol{color:#f8c555}.token.atrule,.token.builtin,.token.important,.token.keyword,.token.selector{color:#cc99cd}.token.attr-value,.token.char,.token.regex,.token.string,.token.variable{color:#7ec699}.token.entity,.token.operator,.token.url{color:#67cdcc}.token.bold,.token.important{font-weight:700}.token.italic{font-style:italic}.token.entity{cursor:help}.token.inserted{color:green}pre[class*=language-].line-numbers{counter-reset:linenumber;padding-left:3.8em;position:relative}pre[class*=language-].line-numbers>code{position:relative;white-space:inherit}.line-numbers .line-numbers-rows{border-right:1px solid #999;font-size:100%;left:-3.8em;letter-spacing:-1px;pointer-events:none;position:absolute;top:0;-webkit-user-select:none;user-select:none;width:3em}.line-numbers-rows>span{counter-increment:linenumber;display:block}.line-numbers-rows>span:before{color:#999;content:counter(linenumber);display:block;padding-right:.8em;text-align:right}html{-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol}body{font-size:1.1rem;margin:0}article,aside,details,figcaption,figure,footer,header,main,menu,nav,section,summary{display:block}audio,canvas,progress,video{display:inline-block}audio:not([controls]){display:none;height:0}progress{vertical-align:baseline}[hidden],template{display:none}a{-webkit-text-decoration-skip:objects;background-color:transparent}a:active,a:hover{outline-width:0}abbr[title]{border-bottom:none;text-decoration:underline;-webkit-text-decoration:underline dotted;text-decoration:underline dotted}b,strong{font-weight:inherit;font-weight:bolder}dfn{font-style:italic}h1{font-size:2em;margin:.67em 0}mark{background-color:#ff0;color:#000}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}img{border-style:none}svg:not(:root){overflow:hidden}code,kbd,pre,samp{font-family:monospace,monospace;font-size:1em}figure{margin:1em 40px}hr{box-sizing:content-box;height:0;overflow:visible}button,input,optgroup,select,textarea{font:inherit;margin:0}optgroup{font-weight:700}button,input{overflow:visible}button,select{text-transform:none}[type=reset],[type=submit],button,html [type=button]{-webkit-appearance:button}[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0}[type=button]:-moz-focusring,[type=reset]:-moz-focusring,[type=submit]:-moz-focusring,button:-moz-focusring{outline:1px dotted ButtonText}fieldset{border:1px solid silver;margin:0 2px;padding:.35em .625em .75em}legend{box-sizing:border-box;color:inherit;display:table;max-width:100%;padding:0;white-space:normal}textarea{overflow:auto}[type=checkbox],[type=radio]{box-sizing:border-box;padding:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-cancel-button,[type=search]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-input-placeholder{color:inherit;opacity:.54}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}html{box-sizing:border-box;font-size:130.5%/1.45em;overflow-y:scroll}*,:after,:before{box-sizing:inherit}body{word-wrap:break-word;color:rgba(0,0,0,.8);font-weight:400}img{margin:0 0 1.45rem;max-width:100%;padding:0}h1,h2,h3,h4,h5,h6{color:inherit;font-weight:600;margin:0 0 .5em;padding:0;text-rendering:optimizeLegibility}h1{font-size:2.25rem}h2{font-size:1.8em}h3{font-size:1.6em}h4{font-size:1rem}h5{font-size:.875em}h6{font-size:.85em}hgroup{margin:0 0 1.45rem;padding:0}ol,ul{list-style-image:none;list-style-position:outside;margin:0 0 1.45rem 1.45rem;padding:0}dd,dl,p{margin:0 0 1.45rem;padding:0}p{line-height:1.5}figure{padding:0}figure,pre{margin:0 0 1.45rem}pre{word-wrap:normal;background:rgba(0,0,0,.04);border-radius:3px;font-size:.85rem;line-height:1.42;overflow:auto;padding:1.45rem}table{border-collapse:collapse;font-size:1rem;line-height:1.45rem;width:100%}fieldset,table{margin:0 0 1.45rem;padding:0}blockquote{border-left:2px solid #999;font-style:italic;margin:5px auto;padding:.5em}blockquote:before{display:none}blockquote:not(:first-of-type){margin-top:.5em}blockquote p{color:#555;font-size:12pt;line-height:1.4}blockquote footer{color:#777;font-size:12pt;margin-top:.5em;padding:0;text-align:left}blockquote footer:before{content:"— "}@element "blockquote" and (min-width: 300px){blockquote{padding:1em 20% 1em 1em}blockquote p{font-size:14pt}}form,iframe,noscript{margin:0 0 1.45rem;padding:0}hr{background:rgba(0,0,0,.2);border:none;height:1px;margin:0 0 calc(1.45rem - 1px);padding:0}address{margin:0 0 1.45rem;padding:0}b,dt,strong,th{font-weight:700}li{margin-bottom:.725rem}ol li,ul li{padding-left:0}li>ol,li>ul{margin-bottom:.725rem;margin-left:1.45rem;margin-top:.725rem}blockquote :last-child,li :last-child,p :last-child{margin-bottom:0}li>p{margin-bottom:.725rem}code,kbd,samp{font-size:.85rem;line-height:1.45rem}abbr,abbr[title],acronym{border-bottom:1px dotted rgba(0,0,0,.5);cursor:help}abbr[title]{text-decoration:none}td,th,thead{text-align:left}td,th{font-feature-settings:"tnum";-moz-font-feature-settings:"tnum";-ms-font-feature-settings:"tnum";-webkit-font-feature-settings:"tnum";border-bottom:1px solid rgba(0,0,0,.12);padding:.725rem .96667rem calc(.725rem - 1px)}td:first-child,th:first-child{padding-left:0}td:last-child,th:last-child{padding-right:0}@media only screen and (max-width:480px){html{font-size:100%}}footer{margin-top:1em}.site-title{font-size:2em;font-weight:700;margin-bottom:10px}.site-title a{color:inherit;text-decoration:none}.site-sub-title{font-style:italic;margin-bottom:0}.post-title{margin-bottom:0}h3.post-title{font-size:1.2em}.post-tag-container{margin:10px 0}.post-meta{margin-bottom:5px}.post-content p{line-height:1.8}.post-content h2{border-bottom:1px solid #eaecef;padding-bottom:.3em}button{cursor:pointer}a{color:#639;text-decoration:none}ul.prev-next{list-style:none;margin-left:0}ul.prev-next li span{font-weight:700;margin-right:.5em}code,tt{background-color:rgba(0,0,0,.04);border-radius:3px;font-family:SFMono-Regular,Consolas,Roboto Mono,Droid Sans Mono,Liberation Mono,Menlo,Courier,monospace;padding:.2em 0}:not(pre)>code[class*=language-]{border-radius:.2em;padding:.15em}pre code{background:none;line-height:1.42}code:after,code:before,tt:after,tt:before{letter-spacing:-.2em}pre code:after,pre code:before,pre tt:after,pre tt:before{content:""}:not(pre)>code[class*=language-text]{background:#f1f1f1;color:inherit}code[class*=language-],pre[class*=language-]{font-size:.9rem}.gatsby-highlight-code-line{background-color:#717171;border-left:.25em solid #6196cc;display:block;margin-left:-1em;margin-right:-1em;padding-left:.75em;padding-right:1em}.gatsby-highlight{background-color:#2d2d2d;border-radius:.2em;margin:.5em 0;overflow:auto;padding:1em}.gatsby-highlight pre[class*=language-]{background-color:transparent;float:left;margin:0;min-width:100%;overflow:initial;padding:0}.gatsby-highlight pre[class*=language-].line-numbers{overflow:initial;padding:0 0 0 2.8em}.donate-intro{margin-bottom:2.5rem;max-width:34em}.donate-intro h1{line-height:1.2}.donate-intro p{margin-bottom:.5rem}.donate-intro .donate-intro-en{color:rgba(0,0,0,.65)}.donate-options{display:grid;gap:3rem 2rem;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:3rem}.donate-option{align-items:center;display:flex;flex-direction:column;text-align:center}.donate-option h2{font-size:1.4em}.donate-cup,.donate-option p{margin-bottom:1rem}.donate-cup{max-width:360px;position:relative;transform-origin:50% 96%;width:100%}.donate-cup-art{display:block;height:auto;width:100%}.donate-line{stroke:#0d0c22;stroke-width:6;stroke-linejoin:round}.donate-straw{stroke:#c2297f;stroke-width:16;stroke-linecap:round}.donate-qr{background:#fff;border-radius:14px;height:auto;left:18%;margin:0;position:absolute;width:64%}.donate-qr-momo{border:3px solid #f5a9d6;top:31%}.donate-qr-bmc{padding:10px;top:34%}.donate-button{border-radius:999px;display:inline-block;font-weight:600;margin-bottom:1rem;padding:.6em 1.6em}.donate-button:hover{text-decoration:underline}.donate-button:focus-visible{outline:3px solid #639;outline-offset:3px}.donate-button-momo{background:#b0206f;color:#fff}.donate-button-bmc{background:#fd0;color:#0d0c22}.donate-option .donate-hint{color:rgba(0,0,0,.65);font-size:.85em;margin-bottom:0;max-width:22em}@media (max-width:700px){.donate-options{grid-template-columns:minmax(0,1fr)}}@media (hover:hover) and (prefers-reduced-motion:no-preference){.donate-cup:hover{animation:donate-nudge .6s ease-out}}@keyframes donate-nudge{25%{transform:rotate(-3deg)}55%{transform:rotate(2deg)}80%{transform:rotate(-1deg)}}</style><style>.gatsby-image-wrapper{position:relative;overflow:hidden}.gatsby-image-wrapper picture.object-fit-polyfill{position:static!important}.gatsby-image-wrapper img{bottom:0;height:100%;left:0;margin:0;max-width:none;padding:0;position:absolute;right:0;top:0;width:100%;object-fit:cover}.gatsby-image-wrapper [data-main-image]{opacity:0;transform:translateZ(0);transition:opacity .25s linear;will-change:opacity}.gatsby-image-wrapper-constrained{display:inline-block;vertical-align:top}</style><noscript><style>.gatsby-image-wrapper noscript [data-main-image]{opacity:1!important}.gatsby-image-wrapper [data-placeholder-image]{opacity:0!important}</style></noscript><script type="module">const e="undefined"!=typeof HTMLImageElement&&"loading"in HTMLImageElement.prototype;e&&document.body.addEventListener("load",(function(e){const t=e.target;if(void 0===t.dataset.mainImage)return;if(void 0===t.dataset.gatsbyImageSsr)return;let a=null,n=t;for(;null===a&&n;)void 0!==n.parentNode.dataset.gatsbyImageWrapper&&(a=n.parentNode),n=n.parentNode;const o=a.querySelector("[data-placeholder-image]"),r=new Image;r.src=t.currentSrc,r.decode().catch((()=>{})).then((()=>{t.style.opacity=1,o&&(o.style.opacity=0,o.style.transition="opacity 500ms linear")}))}),!0);</script></head><body><div id="___gatsby"><div style="outline:none" tabindex="-1" id="gatsby-focus-wrapper"><div><div style="margin:0 auto;max-width:960px;padding:1.45rem 1.0875rem"><div class="site-title"><a href="/">Chung Tran</a></div><p class="site-sub-title">Lôm côm, ba lăng nhăng.</p></div><div style="margin:0 auto;max-width:960px;padding:0px 1.0875rem 1.45rem;padding-top:0"><div class="post-meta"><h1 class="post-title">CastSnap: Chụp nhân vật trong video để train AI mà không gãy tay</h1><small>Date: <!-- -->2026-12-25<!-- --> | Category: <a style="text-decoration:none" href="/categories/tools/">Tools</a></small></div><hr/><div class="post-content"><div><p>Muốn dạy AI nhớ mặt một nhân vật thì phải cho nó xem ảnh. Nhiều ảnh. Đủ góc, đủ biểu cảm, đủ cảnh.</p>
+<p>Mà ảnh ở đâu ra? Ở trong video chứ đâu. Mỗi giây có hai mấy tấm, một tập phim là cả một mỏ vàng. Việc còn lại chỉ là ngồi đào.</p>
+<p>Và mình đã ngồi đào thật.</p>
+<h2>Một ngày làm thợ đào ảnh</h2>
+<p>Quy trình thủ công nó như này:</p>
+<ol>
+<li>Mở video, tua tới đoạn có nhân vật</li>
+<li>Bấm dừng. Trễ mất rồi, nhân vật vừa nhắm mắt</li>
+<li>Tua lại, bấm dừng. Lần này sớm quá</li>
+<li>Tua lại lần nữa. Đẹp! Chụp màn hình</li>
+<li>Ảnh dính luôn thanh điều khiển với con trỏ chuột</li>
+<li>Cắt ảnh, đổi tên, kéo vào đúng thư mục</li>
+<li>Lặp lại vài trăm lần</li>
+</ol>
+<p>Tới tấm thứ 30 thì mình bắt đầu tự hỏi rốt cuộc là mình train AI hay AI đang train mình.</p>
+<p>Có người sẽ bảo: dùng ffmpeg xuất hết frame ra là xong. Ừ thì xong, rồi mình có mấy chục ngàn tấm ảnh, trong đó một nửa là cảnh bầu trời, và một buổi tối ngồi lọc bằng tay xem tấm nào có ai. Đổi từ thợ đào sang thợ đãi cát, lương vẫn vậy.</p>
+<p>Cái mình cần đơn giản hơn nhiều: <strong>đang xem video, thấy nhân vật nào thì bấm một phím, ảnh tự chui vào thư mục của nhân vật đó</strong>.</p>
+<p>Tìm không ra app nào đúng ý, nên mình làm luôn. Tên nó là CastSnap: <em>cast</em> là dàn diễn viên, <em>snap</em> là tách một phát.</p>
+<p><span
+      class="gatsby-resp-image-wrapper"
+      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; "
+    >
+      <a
+    class="gatsby-resp-image-link"
+    href="/static/3462adff7b8478162426c7b9ffe6a53c/d61c2/castsnap.png"
+    style="display: block"
+    target="_blank"
+    rel="noopener"
+  >
+    <span
+    class="gatsby-resp-image-background-image"
+    style="padding-bottom: 63.51351351351351%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAANCAIAAAAmMtkJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC6UlEQVR42k1SS08TURidn6Am0OnMncedV0vL9GGhIlJKaAV5lIdQhFKgtLQ8BAYklFcbgQKltNQCAoYgCwyokbBxIZjowkR3qHGjBhM3JmzY+Qe8uDAmJyf3u1++k/PdezBdjlajkURJJAEAFIXjuFp9ARWOq1QX/K+kKEYQtQicIOlzDQwDMcCZccYIoImXzAgkNOG0iWCMUDRxopHmjCraoKKNFDQQnMhr9TQD0TDFa3BAY17vOIK/c6LRPdboDocCk62t423eiWBg0uMZ7/JPdfomg4GI+869EaejyW5DEuZc43hTtc1swoIdSwNdyf5Asrcz2eNbDqEykBoKJZVgYqQ7Ndq3PNafDvdlWppmt3zO7spCIOqvmfMX2t0lFgu21LeUVtIbY+uZ4dX10dmNcDwajG5NJfYWk9uJ2JNYcnMqsTySnvTPzyvWtsZ8CuoL8/JW73pKrVbseyp2FB6JVroOlKHTh/GNnqDMazvLK34+Xfx2ED/dVb4+HjpZib+KRJSow+WxCaLBarEerUQbHHbsaPb+M8X/Nt5zPDP4KTP9Zq5/X3Ft93mP44mPu+nf7zbPjtd+7Mx8WZs2yFrAUAAwJMmwrAQAi7kc3R1ljScZZbS2rqWqq6NOeRH2hZsHa2/21pSEXmbSh6nUgHtY8QyQpEACWk0AxJAXAMVg1y23Y7eq3s8Obgfa7VdrdqZcZ68nPmw1NzirS8vrIw8qIulKZ1mdSa7meA0niDl6A+RFSZND0Sxmk52fW+znMf/pqDdUZDt5VPDrueP8sKi/zl4ftC/sF8/tFbf02CXo5EUN+uKCG3bIS5cuX8lWqTHIQBmyuQwwsrRegBaZlzW0yOIUoVZTOA0JmiPUAM/KIiG8sJqVjUJH8IKEhDBJcxE3nWzUyQZJq9PqUIZ4FQ4IklITFBJAIEkamWRYDg2rcAKt/deFiHG8BJEPSctxAooeapMkelKa/A/oErXQASkiFRbyiAHF/gHpk+D1GTVMagAAAABJRU5ErkJggg=='); background-size: cover; display: block;"
+  ></span>
+  <img
+        class="gatsby-resp-image-image"
+        alt="CastSnap với ba nhân vật, mỗi người một khung chụp riêng"
+        title=""
+        src="/static/3462adff7b8478162426c7b9ffe6a53c/fcda8/castsnap.png"
+        srcset="/static/3462adff7b8478162426c7b9ffe6a53c/12f09/castsnap.png 148w,
+/static/3462adff7b8478162426c7b9ffe6a53c/e4a3f/castsnap.png 295w,
+/static/3462adff7b8478162426c7b9ffe6a53c/fcda8/castsnap.png 590w,
+/static/3462adff7b8478162426c7b9ffe6a53c/efc66/castsnap.png 885w,
+/static/3462adff7b8478162426c7b9ffe6a53c/c83ae/castsnap.png 1180w,
+/static/3462adff7b8478162426c7b9ffe6a53c/d61c2/castsnap.png 1800w"
+        sizes="(max-width: 590px) 100vw, 590px"
+        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
+        loading="lazy"
+        decoding="async"
+      />
+  </a>
+    </span></p>
+<h2>Xem phim mà cũng là làm việc</h2>
+<p>Mỗi nhân vật được phát một con số. Mia là 1, Leo là 2, Nora là 3. Video cứ chạy, thấy ai thì bấm số người đó:</p>
+<p><img src="/a5dfec5054b53d3974f4fe5ed17e975d/chup-nhan-vat.gif" alt="Bấm phím để chụp cho từng nhân vật, sau đó bật tự chụp"></p>
+<p>Mỗi lần bấm là có thêm một vạch màu trên dòng thời gian, nên nhìn phát biết ngay ai đang bị bỏ đói ảnh, đoạn nào chưa chụp.</p>
+<p>Các bước thì có vậy thôi:</p>
+<ol>
+<li>Chọn một thư mục làm project</li>
+<li>Mở video, nhập tên các nhân vật, bấm <strong>Bắt đầu</strong></li>
+<li>Bấm phím từ <code class="language-text">1</code> tới <code class="language-text">9</code>, chụp tới khi nào chán thì nghỉ</li>
+</ol>
+<p>Ảnh lấy thẳng từ file video gốc chứ không phải chụp màn hình. Video 1080p thì ảnh toàn khung ra đúng 1920 × 1080, không dính thanh điều khiển, không dính con trỏ chuột, không dính luôn cái thông báo Zalo của sếp.</p>
+<h2>Mỗi người một khung</h2>
+<p>Train AI thì thường chỉ cần cái mặt, đâu cần cả bầu trời phía sau. Nên mỗi nhân vật có thể có khung chụp riêng: bấm biểu tượng cắt cạnh tên, kéo chuột trên video là xong.</p>
+<p><span
+      class="gatsby-resp-image-wrapper"
+      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; "
+    >
+      <a
+    class="gatsby-resp-image-link"
+    href="/static/a9aa2a3345ad6915f5b900b0310ce6d0/d61c2/khung-rieng.png"
+    style="display: block"
+    target="_blank"
+    rel="noopener"
+  >
+    <span
+    class="gatsby-resp-image-background-image"
+    style="padding-bottom: 63.51351351351351%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAANCAIAAAAmMtkJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC6klEQVR42k2Sy08TQRzH96AxoqIUut3X7GN2t13eLUGjEooiDxWwSgsiFUqx0CcVKIihFNRACqVlQcEQ4QIikggqF72YaDTReNEL6sHHAQ/Gx8X/wClcnHySmW8m3/lNvvliSqYi62VRkimKpmmg0xHbS4sTOAJJMil1aCNpkmIQvCBm5+SxnIBxUgGAJtlQoGQlgbIJCCZeNGZlI2nUKyaaNwLBKEj5UJ8piDJ6ArA8lPQM4LEWR9jbNuB1RerP91+0h/3uAacj7HKGPW2RluZIwD0U8Ax2+q85mvqMhhzAgLR0rUaTAUWZFyTM54x3XEoEtvC3JjyOeMg92eNNhDzjff5xdLjim+h2q87G4ebiI5kSxEmGJGkRSmg+lgjGp0PqbK86HZqY6opPdsa67V1z4dG1scmV4cRqdHRxMDrdo476RurKcmWRIyiWpGgIYdL8cWps0d3ef+rUk6s9X2cSw3Z7rqhvrzr9/f7E5gP129LlzwvBjZvRFzciNZZCSZFomkNmUZZZDmLrkfBdn31jvu9xv//9reGnQ57VkGUh6FwdjL2ei/99Offj2eynOzc+zFw/eCiHgxBFzXK8sP1t81FXr9X6JuZ1HD9dU+5zWAIPr7b4rcFKs6f8cNtabPxRYqy1ujPY0KHRkLtT9qbuT9uXeiBlT2qGlsCKTJZ5a/XbeF/MZivMq1mPnvn1fOjVbVvFkZqSUktYrRyYOnmi3KJIFYFAcGFxYTweVyfVpXtLlrPnsMbD5T9bj/1RO955ba6y4i+LRzdXTvxeK2qrKql1m6PL5pHlkqbLZpkvPV5a1nCh0dXuratvqLXa8o0FGIUTBpqUtBkijgOKkDjCAEm9QDAUQQGSFSgWUhSjw3XJbmnScU6Q0zTaHTt3pWfgGA04iuGgrAiiHnCQBjxBAgRJbUEmoWgWxYOiQt1AJUNpUzRINkySFVGUFUOmJOnRNccJDMMi6P9gAIeajMYADnkNqJzbaf8DkbffBkf5cT8AAAAASUVORK5CYII='); background-size: cover; display: block;"
+  ></span>
+  <img
+        class="gatsby-resp-image-image"
+        alt="Danh sách nhân vật, cạnh mỗi tên có nút vẽ khung chụp riêng"
+        title=""
+        src="/static/a9aa2a3345ad6915f5b900b0310ce6d0/fcda8/khung-rieng.png"
+        srcset="/static/a9aa2a3345ad6915f5b900b0310ce6d0/12f09/khung-rieng.png 148w,
+/static/a9aa2a3345ad6915f5b900b0310ce6d0/e4a3f/khung-rieng.png 295w,
+/static/a9aa2a3345ad6915f5b900b0310ce6d0/fcda8/khung-rieng.png 590w,
+/static/a9aa2a3345ad6915f5b900b0310ce6d0/efc66/khung-rieng.png 885w,
+/static/a9aa2a3345ad6915f5b900b0310ce6d0/c83ae/khung-rieng.png 1180w,
+/static/a9aa2a3345ad6915f5b900b0310ce6d0/d61c2/khung-rieng.png 1800w"
+        sizes="(max-width: 590px) 100vw, 590px"
+        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
+        loading="lazy"
+        decoding="async"
+      />
+  </a>
+    </span></p>
+<p>Còn đây là ảnh nó xuất ra. Mỗi hàng là một thư mục, mình chưa phải kéo thả hay đổi tên tấm nào:</p>
+<p><span
+      class="gatsby-resp-image-wrapper"
+      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 590px; "
+    >
+      <a
+    class="gatsby-resp-image-link"
+    href="/static/a0c86aa057b890a419967d026c3be9e3/1d499/dataset.png"
+    style="display: block"
+    target="_blank"
+    rel="noopener"
+  >
+    <span
+    class="gatsby-resp-image-background-image"
+    style="padding-bottom: 50%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAKCAIAAAA7N+mxAAAACXBIWXMAAAAAAAAAAAHqZRakAAACbUlEQVR42gFiAp39AJ1pX4FUTcCFdpBgV4FTSsWGd8CFdKVvZYRVULd/crh/coVVUaVvZr6EdpllX4xcWLqBda94boRVUqRyaQCYal3XmW+bcGmfcV/VmG+idWydd3WebmHVl22acWqNZ2jHjGe5hGuLaWyueWLMkGuRamqfcGfSlWyWbGAAZkZJv4NlQTNHXkRHvIBiUT1OHylNaEhLvoJjRDdJLytHtHtfgFhTGyNHhlxTr3hfKihFUj5MwINkUjxFAHdPTV9FQopmXpZoYWxNSl1FRoFlYYxeXWFHRXlaWIVfY3FPTnJVUXtcYn9WWWtQTXtdXoJbYGxOTXlaVwCYbFltTDmvf3PJkX13Uj+GX1DSloS2gGplRzildmfVlX92U0J/XE7Wl4ObbFphRjnCinnCiHNjRziNZ1sAgWNivoZmZFJqXE5ktIFml29pVkpkhWhqvoRjcVlnalhos39lmG5mXlBmmXJns35jZFJngGVovoVjclhiAIBlVbmRZ2hUVlBCT6+JY5t5YUQ6TXReWraOaGxXVU9DUaiFZ5JzYEQ7TYhtX6uGZ1FFUGZUVrKMa2tYVQDirHrtsnLamXrXn3/xt3bnp3fMk3zttIbtsXDUmHfapYXwtXXio3TLl4DvtX7lp27Mk3zosIXssHDGjXEAqImD7MKlp397kXF14rqhx6CQjGpwoIKE9MimpIF8hGl04rmf0qiRe2FuxaCS57ydjm5ypYaF88eloX10AEJCSnx4Uzo5TSsrR3FvUVtZUSgnRzo7TXx4VUFATSkoSG1qVGBcUyUkR1JRUXZyVS4tSTo5TX15Vz8+S5oEFrB4xLqMAAAAAElFTkSuQmCC'); background-size: cover; display: block;"
+  ></span>
+  <img
+        class="gatsby-resp-image-image"
+        alt="Ảnh xuất ra, mỗi hàng là một nhân vật"
+        title=""
+        src="/static/a0c86aa057b890a419967d026c3be9e3/fcda8/dataset.png"
+        srcset="/static/a0c86aa057b890a419967d026c3be9e3/12f09/dataset.png 148w,
+/static/a0c86aa057b890a419967d026c3be9e3/e4a3f/dataset.png 295w,
+/static/a0c86aa057b890a419967d026c3be9e3/fcda8/dataset.png 590w,
+/static/a0c86aa057b890a419967d026c3be9e3/efc66/dataset.png 885w,
+/static/a0c86aa057b890a419967d026c3be9e3/c83ae/dataset.png 1180w,
+/static/a0c86aa057b890a419967d026c3be9e3/1d499/dataset.png 1632w"
+        sizes="(max-width: 590px) 100vw, 590px"
+        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
+        loading="lazy"
+        decoding="async"
+      />
+  </a>
+    </span></p>
+<p>Trong project nhìn gọn gàng như phòng mới dọn đón Tết:</p>
+<div class="gatsby-highlight" data-language="text"><pre class="language-text"><code class="language-text">Rooftop/
+├── castsnap.toml
+├── Mia/
+│   ├── episode-01_00-00-00-560.png
+│   └── episode-01_00-00-02-680.png
+├── Leo/
+│   └── episode-01_00-00-01-280.png
+└── Nora/
+    └── episode-01_00-00-01-960.png</code></pre></div>
+<p>Tên file có sẵn tên video với thời điểm chụp. Sau này thấy tấm nào kỳ kỳ thì biết đường quay lại xem.</p>
+<h2>Lười hơn nữa: tự chụp</h2>
+<p>Bấm phím cũng mỏi tay chứ bộ. Bật <strong>Tự chụp</strong>, chọn mỗi frame hoặc theo khoảng thời gian, ví dụ 500 ms một tấm, rồi bấm play và đi pha cà phê.</p>
+<p>Nhân vật nào không muốn tự chụp thì tắt riêng người đó. Lỡ chụp hố thì <code class="language-text">Ctrl+Z</code> (Mac là <code class="language-text">Cmd+Z</code>), cả loạt ảnh vừa rồi chui vào Thùng rác.</p>
+<p>Cảnh báo nhẹ: chế độ mỗi frame ngốn ổ cứng rất kinh. Video 1080p mà lưu PNG toàn khung thì có thể lên tới vài GB cho mỗi phút. Dùng khung nhỏ lại hoặc chuyển sang JPG, đừng để tới lúc máy báo đầy ổ rồi đi xóa ảnh cưới.</p>
+<h2>Mấy món nhỏ mà mình tâm đắc</h2>
+<p><strong>Bù trễ tay.</strong> Mắt thấy, não xử lý, ngón tay bấm, tới nơi thì khoảnh khắc đẹp đã đi xa. Chỉnh <strong>Bù trễ</strong> thành số âm, app sẽ lấy frame trước lúc bạn bấm một chút. Tuổi tác không còn là rào cản.</p>
+<p><strong>Đi từng frame.</strong> Phím <code class="language-text">,</code> lùi một frame, phím <code class="language-text">.</code> tiến một frame. Săn đúng khoảnh khắc nhân vật mở mắt.</p>
+<p><strong>Không lưu trùng.</strong> Lỡ bấm 2 lần cùng một chỗ, cùng nhân vật, cùng khung thì chỉ có một tấm.</p>
+<p><strong>Không động vào đồ của bạn.</strong> Xóa nhân vật khỏi danh sách thì thư mục ảnh vẫn còn nguyên. Công đào cả buổi mà mất vì một cú click thì ai chịu nổi.</p>
+<p>Đủ bộ phím tắt đây:</p>
+<table>
+<thead>
+<tr>
+<th>Phím</th>
+<th>Làm gì</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="language-text">1</code> tới <code class="language-text">9</code></td>
+<td>Chụp cho nhân vật tương ứng</td>
+</tr>
+<tr>
+<td><code class="language-text">Space</code></td>
+<td>Phát, dừng</td>
+</tr>
+<tr>
+<td><code class="language-text">,</code> và <code class="language-text">.</code></td>
+<td>Lùi, tiến một frame</td>
+</tr>
+<tr>
+<td><code class="language-text">←</code> và <code class="language-text">→</code></td>
+<td>Lùi, tiến 5 giây</td>
+</tr>
+<tr>
+<td><code class="language-text">[</code> và <code class="language-text">]</code></td>
+<td>Phát chậm lại, nhanh lên</td>
+</tr>
+<tr>
+<td><code class="language-text">M</code></td>
+<td>Tắt, bật tiếng</td>
+</tr>
+<tr>
+<td><code class="language-text">Ctrl+Z</code> hoặc <code class="language-text">Cmd+Z</code></td>
+<td>Hoàn tác</td>
+</tr>
+</tbody>
+</table>
+<h2>Nó không làm được gì?</h2>
+<ul>
+<li><strong>Không tự nhận diện khuôn mặt.</strong> Ai là ai thì bạn vẫn phải là người bấm.</li>
+<li><strong>Không mở được video có DRM</strong>, tức là phim tải trong app của mấy dịch vụ xem phim trả tiền.</li>
+<li><strong>Không train giùm bạn.</strong> Nó lo khúc gom ảnh, khúc sau là chuyện của bạn với cái card đồ họa.</li>
+</ul>
+<p>Với lại nhớ để ý bản quyền video, và nếu là người thật thì hỏi ý người ta một tiếng nhé. AI học nhanh lắm, mà học bậy cũng nhanh.</p>
+<h2>Tải về</h2>
+<p>Miễn phí, mã nguồn mở, giấy phép MIT. Giao diện có tiếng Việt, Anh, Nga, Nhật và Trung.</p>
+<table>
+<thead>
+<tr>
+<th>Máy của bạn</th>
+<th>Tải</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>macOS, chip Apple (M1 tới giờ)</td>
+<td><a href="https://github.com/chungtran4078/CastSnap/releases/latest/download/CastSnap-macos-arm64.zip" target="_blank" rel="nofollow">CastSnap-macos-arm64.zip</a></td>
+</tr>
+<tr>
+<td>Windows x64</td>
+<td><a href="https://github.com/chungtran4078/CastSnap/releases/latest/download/CastSnap-windows-x64.zip" target="_blank" rel="nofollow">CastSnap-windows-x64.zip</a></td>
+</tr>
+<tr>
+<td>Linux x64</td>
+<td><a href="https://github.com/chungtran4078/CastSnap/releases/latest/download/CastSnap-linux-x64.tar.gz" target="_blank" rel="nofollow">CastSnap-linux-x64.tar.gz</a></td>
+</tr>
+</tbody>
+</table>
+<p>App chưa ký chứng chỉ nên lần đầu mở máy sẽ nhìn nó với ánh mắt nghi ngờ:</p>
+<ul>
+<li><strong>Windows:</strong> bấm <strong>More info</strong>, rồi <strong>Run anyway</strong>.</li>
+<li><strong>macOS:</strong> giải nén xong thì chạy lệnh này rồi mở lại:</li>
+</ul>
+<div class="gatsby-highlight" data-language="bash"><pre class="language-bash"><code class="language-bash">xattr <span class="token parameter variable">-dr</span> com.apple.quarantine CastSnap.app</code></pre></div>
+<p>Bạn nào xài Mac chip Intel, hoặc đơn giản là thích tự chạy từ code thì cài <a href="https://docs.astral.sh/uv/" target="_blank" rel="nofollow">uv</a> rồi:</p>
+<div class="gatsby-highlight" data-language="bash"><pre class="language-bash"><code class="language-bash"><span class="token function">git</span> clone https://github.com/chungtran4078/CastSnap.git
+<span class="token builtin class-name">cd</span> CastSnap
+uv <span class="token function">sync</span>
+uv run castsnap</code></pre></div>
+<h2>Chốt lại</h2>
+<p>App này mới ra lò, bản 0.1 còn nóng hổi, nên nếu nó dở chứng thì <a href="https://github.com/chungtran4078/CastSnap/issues" target="_blank" rel="nofollow">báo mình ở đây</a>. Code nằm ở <a href="https://github.com/chungtran4078/CastSnap" target="_blank" rel="nofollow">chungtran4078/CastSnap</a>.</p>
+<p>Còn nếu nó cứu được cổ tay của bạn thì <a href="https://chungtran4078.github.io/donate/" target="_blank" rel="nofollow">mời mình ly cà phê</a> nha. Rẻ hơn tiền đi vật lý trị liệu nhiều.</p></div></div><div class="post-tag-container"><span>Tags: </span><a style="text-decoration:none" href="/tags/ai/"><button>ai</button></a><a style="text-decoration:none" href="/tags/dataset/"><button>dataset</button></a><a style="text-decoration:none" href="/tags/video/"><button>video</button></a><a style="text-decoration:none" href="/tags/opensource/"><button>opensource</button></a><a style="text-decoration:none" href="/tags/tool/"><button>tool</button></a></div><hr/><ul class="prev-next"><li><span>Prev:</span><a rel="prev" href="/makerlapse-bien-anh-in-3d-thanh-video-timelapse/">MakerLapse: Biến đống ảnh in 3D thành video timelapse</a></li><li><span>Next:</span><a rel="next" href="/objectbox-browser-xem-database-khong-can-docker/">Mình đã sút ObjectBox Admin ra chuồng gà</a></li></ul><footer>© me 2018, Built with <a target="_blank" rel="noopener noreferrer" href="https://www.gatsbyjs.org">Gatsby</a> · <a href="/donate/">Mời mình ly cà phê</a></footer></div></div></div><div id="gatsby-announcer" style="position:absolute;top:0;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border:0" aria-live="assertive" aria-atomic="true"></div></div><script id="gatsby-script-loader">/*<![CDATA[*/window.pagePath="/castsnap-chup-nhan-vat-trong-video-de-train-ai/";/*]]>*/</script><!-- slice-start id="_gatsby-scripts-1" -->
+          <script
+            id="gatsby-chunk-mapping"
+          >
+            window.___chunkMapping="{\"app\":[\"/app-e9d40bef3d693286fe3a.js\"],\"component---src-pages-404-jsx\":[\"/component---src-pages-404-jsx-def8eb7a53c1f10cb445.js\"],\"component---src-pages-donate-tsx\":[\"/component---src-pages-donate-tsx-e956e6cb2fa6d9824814.js\"],\"component---src-pages-index-tsx\":[\"/component---src-pages-index-tsx-3949bd6d50acf04bb127.js\"],\"component---src-templates-blog-post-tsx\":[\"/component---src-templates-blog-post-tsx-bfc77654fd54459aed66.js\"],\"component---src-templates-category-tsx\":[\"/component---src-templates-category-tsx-651add2e3ca125124f7e.js\"],\"component---src-templates-tag-tsx\":[\"/component---src-templates-tag-tsx-8b16a98ec50c75750cfe.js\"]}";
+          </script>
+        <script>window.___webpackCompilationHash="231593b2e547d1b91329";</script><script src="/webpack-runtime-a1c8147dedb316d09495.js" async></script><script src="/framework-7279f9afef369763f19f.js" async></script><script src="/app-e9d40bef3d693286fe3a.js" async></script><!-- slice-end id="_gatsby-scripts-1" --></body></html>
